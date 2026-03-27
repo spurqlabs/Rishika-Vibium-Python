@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__vibium__browser_press",
+      "mcp__vibium__browser_screenshot",
+      "Read(//c/Users/Rishika/Pictures/Vibium/**)",
+      "mcp__vibium__browser_find",
+      "mcp__vibium__browser_count",
+      "mcp__vibium__browser_find_all",
+      "mcp__vibium__browser_evaluate",
+      "mcp__vibium__browser_start",
+      "mcp__vibium__browser_stop",
+      "mcp__vibium__browser_type",
+      "Bash(dir \"F:\\\\Vibium framework\\\\screenshots\")",
+      "mcp__vibium__browser_scroll_into_view",
+      "Bash(python -m behave features/recruitment_module.feature --no-capture)",
+      "Bash(sort -t _ -k1)"
+    ]
+  }
+}

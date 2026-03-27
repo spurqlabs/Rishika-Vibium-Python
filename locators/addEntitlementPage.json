@@ -1,0 +1,11 @@
+{
+  "individualEmployeeRadio": { "strategy": "text",        "value": "Individual Employee" },
+  "multipleEmployeesRadio":  { "strategy": "text",        "value": "Multiple Employees" },
+  "employeeNameInput":       { "strategy": "placeholder", "value": "Type for hints..." },
+  "leaveTypeSelect":         { "strategy": "css",         "value": ".oxd-select-wrapper:first-of-type .oxd-select-text-input" },
+  "leavePeriodSelect":       { "strategy": "css",         "value": ".oxd-select-wrapper:last-of-type .oxd-select-text-input" },
+  "entitlementInput":        { "strategy": "css",         "value": "form input.oxd-input" },
+  "saveButton":              { "strategy": "css",         "value": "button[type='submit']" },
+  "cancelButton":            { "strategy": "text",        "value": "Cancel" },
+  "successToast":            { "strategy": "css",         "value": ".oxd-toast" }
+}

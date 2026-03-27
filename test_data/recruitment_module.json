@@ -1,0 +1,27 @@
+{
+  "TC004 - View Candidate details, download resume and schedule Interview": {
+    "credentials": {
+      "username": "Admin",
+      "password": "admin123"
+    },
+    "candidate": {
+      "firstName": "John",
+      "middleName": "Auto",
+      "lastName": "Tester",
+      "vacancy": "Senior QA Lead",
+      "email": "johntester.auto@example.com",
+      "contactNumber": "9876543210",
+      "keywords": "automation,selenium,testing",
+      "dateOfApplication": "2026-25-03",
+      "notes": "Automated test candidate for QA Lead position"
+    },
+    "shortlist": {
+      "notes": "Candidate shortlisted via automation. Strong QA background."
+    },
+    "expectedResults": {
+      "candidateSuccess": "Successfully Saved",
+      "shortlistSuccess": "Successfully Saved",
+      "loginPageUrl": "/auth/login"
+    }
+  }
+}

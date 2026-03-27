@@ -1,0 +1,4 @@
+{
+  "timesheetDropdown": { "strategy": "css", "value": ".oxd-topbar-body-nav-tab:first-child" },
+  "myTimesheetsLink": { "strategy": "css", "value": ".oxd-dropdown-menu a[role='menuitem']:first-child" }
+}

@@ -1,0 +1,13 @@
+{
+  "projectInput":          { "strategy": "placeholder", "value": "Type for hints..." },
+  "activitySelect":        { "strategy": "css",         "value": ".orangehrm-timesheet-table-body-cell .oxd-select-text-input" },
+  "mondayDurationInput":   { "strategy": "css",         "value": ".orangehrm-timesheet-table-body-row:first-child td:nth-child(3) input" },
+  "tuesdayDurationInput":  { "strategy": "css",         "value": ".orangehrm-timesheet-table-body-row:first-child td:nth-child(4) input" },
+  "wednesdayDurationInput":{ "strategy": "css",         "value": ".orangehrm-timesheet-table-body-row:first-child td:nth-child(5) input" },
+  "thursdayDurationInput": { "strategy": "css",         "value": ".orangehrm-timesheet-table-body-row:first-child td:nth-child(6) input" },
+  "fridayDurationInput":   { "strategy": "css",         "value": ".orangehrm-timesheet-table-body-row:first-child td:nth-child(7) input" },
+  "saturdayDurationInput": { "strategy": "css",         "value": ".orangehrm-timesheet-table-body-row:first-child td:nth-child(8) input" },
+  "sundayDurationInput":   { "strategy": "css",         "value": ".orangehrm-timesheet-table-body-row:first-child td:nth-child(9) input" },
+  "saveButton":            { "strategy": "text",        "value": "Save" },
+  "cancelButton":          { "strategy": "text",        "value": "Cancel" }
+}

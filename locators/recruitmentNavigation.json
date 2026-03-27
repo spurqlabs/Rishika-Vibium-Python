@@ -1,0 +1,5 @@
+{
+  "recruitmentMenu":  { "strategy": "text", "value": "Recruitment" },
+  "candidatesItem":   { "strategy": "text", "value": "Candidates" },
+  "vacanciesItem":    { "strategy": "text", "value": "Vacancies" }
+}

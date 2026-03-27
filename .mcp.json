@@ -1,0 +1,21 @@
+{
+  "mcpServers": {
+    "vibium": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["vibium", "mcp"],
+      "env": {}
+    },
+    "Spurquality-MCP": {
+      "type": "http",
+      "url": "https://spur-mcp.onrender.com/mcp",
+      "headers": {
+        "user-email": "rishika.pande@spurqlabs.com",
+        "secret-key": "613ab722298b1f05cfce3cc9143cae6b95b7c9459871de243cf3c196b64afa15",
+        "organization": "SpurQLabs",
+        "base-url": "https://api-spurqlabs.spurquality.com",
+        "ProjectName": "Playground"
+      }
+    }
+  }
+}

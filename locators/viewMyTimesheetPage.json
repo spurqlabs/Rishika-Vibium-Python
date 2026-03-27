@@ -1,0 +1,4 @@
+{
+  "editButton":   { "strategy": "css", "value": ".orangehrm-timesheet-footer--options .oxd-button--ghost" },
+  "submitButton": { "strategy": "css", "value": ".orangehrm-timesheet-footer--options .oxd-button--secondary" }
+}

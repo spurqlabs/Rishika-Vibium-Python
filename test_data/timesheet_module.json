@@ -1,0 +1,25 @@
+{
+  "Edit existing timesheet entry with manual step flow": {
+    "credentials": {
+      "username": "Admin",
+      "password": "admin123"
+    },
+    "timesheet": {
+      "projectSearch": "Apache",
+      "projectName": "Apache Software Foundation - ASF - Phase 1",
+      "activityName": "Feature Development",
+      "timeDuration": {
+        "monday": "8:00",
+        "tuesday": "7:30",
+        "wednesday": "6:00",
+        "thursday": "8:00",
+        "friday": "5:00",
+        "saturday": "6:30",
+        "sunday": "9:00"
+      }
+    },
+    "expectedResults": {
+      "loginPageUrl": "/auth/login"
+    }
+  }
+}

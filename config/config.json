@@ -1,0 +1,25 @@
+{
+  "application": {
+    "baseUrl": "https://opensource-demo.orangehrmlive.com",
+    "loginUrl": "/web/index.php/auth/login",
+    "dashboardUrl": "/web/index.php/dashboard/index",
+    "leaveModuleUrl": "/web/index.php/leave/viewLeaveModule",
+    "addEntitlementUrl": "/web/index.php/leave/addEntitlement"
+  },
+  "browser": {
+    "name": "chromium",
+    "headless": false,
+    "slowMo": 0
+  },
+  "timeouts": {
+    "pageLoad": 60000,
+    "elementWait": 10000,
+    "implicit": 5000
+  },
+  "execution": {
+    "mode": "headed",
+    "screenshotsOnFailure": true,
+    "screenshotsDir": "screenshots",
+    "reportsDir": "reports"
+  }
+}

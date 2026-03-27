@@ -1,0 +1,11 @@
+{
+  "pageHeading":      { "strategy": "css",         "value": "h6.oxd-text" },
+  "leaveTypeSelect":  { "strategy": "css",         "value": ".oxd-select-wrapper .oxd-select-text-input" },
+  "leaveBalance":     { "strategy": "css",         "value": ".oxd-input-group__label" },
+  "fromDateInput":    { "strategy": "css",         "value": ".oxd-grid-4 .oxd-grid-item:nth-child(1) input" },
+  "toDateInput":      { "strategy": "css",         "value": ".oxd-grid-4 .oxd-grid-item:nth-child(2) input" },
+  "commentsTextarea": { "strategy": "css",         "value": "textarea" },
+  "applyButton":      { "strategy": "css",         "value": "button[type='submit']" },
+  "successToast":     { "strategy": "css",         "value": ".oxd-toast" },
+  "cancelButton":     { "strategy": "css",         "value": "button[type='button']" }
+}

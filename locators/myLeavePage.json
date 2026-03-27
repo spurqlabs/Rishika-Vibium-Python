@@ -1,0 +1,13 @@
+{
+  "pageHeading":       { "strategy": "css",  "value": "h5.oxd-text" },
+  "fromDateInput":     { "strategy": "css",  "value": ".oxd-grid-4 .oxd-grid-item:nth-child(1) input" },
+  "toDateInput":       { "strategy": "css",  "value": ".oxd-grid-4 .oxd-grid-item:nth-child(2) input" },
+  "statusDropdown":    { "strategy": "css",  "value": ".oxd-select-wrapper" },
+  "leaveTypeDropdown": { "strategy": "css",  "value": ".oxd-select-wrapper:last-of-type" },
+  "searchButton":      { "strategy": "css",  "value": "button[type='submit']" },
+  "resetButton":       { "strategy": "css",  "value": "button[type='reset']" },
+  "leaveTable":        { "strategy": "css",  "value": ".oxd-table" },
+  "tableRows":         { "strategy": "css",  "value": ".oxd-table-body .oxd-table-row" },
+  "noRecordsMsg":      { "strategy": "text", "value": "No Records Found" },
+  "recordsFoundLabel": { "strategy": "css",  "value": ".orangehrm-horizontal-padding span" }
+}

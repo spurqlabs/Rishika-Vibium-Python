@@ -1,0 +1,18 @@
+{
+  "applyTab":                  { "strategy": "text", "value": "Apply" },
+  "myLeaveTab":                { "strategy": "text", "value": "My Leave" },
+  "entitlementsMenu":          { "strategy": "text", "value": "Entitlements" },
+  "reportsMenu":               { "strategy": "text", "value": "Reports" },
+  "configureMenu":             { "strategy": "text", "value": "Configure" },
+  "leaveListTab":              { "strategy": "text", "value": "Leave List" },
+  "assignLeaveTab":            { "strategy": "text", "value": "Assign Leave" },
+  "addEntitlementsItem":       { "strategy": "text", "value": "Add Entitlements" },
+  "employeeEntitlementsItem":  { "strategy": "text", "value": "Employee Entitlements" },
+  "myEntitlementsItem":        { "strategy": "text", "value": "My Entitlements" },
+  "leaveUsageReportItem":      { "strategy": "text", "value": "Leave Entitlements and Usage Report" },
+  "myLeaveReportItem":         { "strategy": "text", "value": "My Leave Entitlements and Usage Report" },
+  "leavePeriodItem":           { "strategy": "text", "value": "Leave Period" },
+  "leaveTypesItem":            { "strategy": "text", "value": "Leave Types" },
+  "workWeekItem":              { "strategy": "text", "value": "Work Week" },
+  "holidaysItem":              { "strategy": "text", "value": "Holidays" }
+}

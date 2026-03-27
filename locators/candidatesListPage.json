@@ -1,0 +1,7 @@
+{
+  "addButton":          { "strategy": "text", "value": "Add" },
+  "searchButton":       { "strategy": "text", "value": "Search" },
+  "viewCandidateIcon":  { "strategy": "css",  "value": ".oxd-table-body .oxd-table-row:first-child .bi-eye-fill" },
+  "shortlistButton":    { "strategy": "css",  "value": ".oxd-button--success" },
+  "rejectButton":       { "strategy": "css",  "value": ".oxd-button--danger" }
+}

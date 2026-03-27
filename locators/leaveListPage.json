@@ -1,0 +1,13 @@
+{
+  "fromDateInput":       { "strategy": "css",         "value": "input[placeholder='yyyy-dd-mm']:first-of-type" },
+  "toDateInput":         { "strategy": "css",         "value": "input[placeholder='yyyy-dd-mm']:last-of-type" },
+  "statusDropdown":      { "strategy": "css",         "value": ".oxd-select-wrapper" },
+  "leaveTypeDropdown":   { "strategy": "css",         "value": ".oxd-select-wrapper:last-of-type" },
+  "employeeNameInput":   { "strategy": "placeholder", "value": "Type for hints..." },
+  "subUnitDropdown":     { "strategy": "css",         "value": ".oxd-select-wrapper:nth-of-type(2)" },
+  "pastEmployeesToggle": { "strategy": "css",         "value": ".oxd-switch-input" },
+  "searchButton":        { "strategy": "css",         "value": "button[type='submit']" },
+  "resetButton":         { "strategy": "css",         "value": "button[type='reset']" },
+  "tableRows":           { "strategy": "css",         "value": ".oxd-table-body .oxd-table-row" },
+  "noRecordsMsg":        { "strategy": "text",        "value": "No Records Found" }
+}

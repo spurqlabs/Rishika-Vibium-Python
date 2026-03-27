@@ -1,0 +1,14 @@
+{
+  "firstNameInput":     { "strategy": "css",         "value": "input.orangehrm-firstname" },
+  "middleNameInput":    { "strategy": "css",         "value": "input.orangehrm-middlename" },
+  "lastNameInput":      { "strategy": "css",         "value": "input.orangehrm-lastname" },
+  "vacancySelect":      { "strategy": "css",         "value": ".oxd-select-wrapper .oxd-select-text-input" },
+  "emailInput":         { "strategy": "css",         "value": ".oxd-form-row:nth-child(3) .oxd-grid-item:first-child input" },
+  "contactInput":       { "strategy": "css",         "value": ".oxd-form-row:nth-child(3) .oxd-grid-item:last-child input" },
+  "keywordsInput":      { "strategy": "placeholder", "value": "Enter comma seperated words..." },
+  "dateOfApplication":  { "strategy": "placeholder", "value": "yyyy-dd-mm" },
+  "notesTextarea":      { "strategy": "css",         "value": "textarea[placeholder='Type here']" },
+  "saveButton":         { "strategy": "css",         "value": "button[type='submit']" },
+  "cancelButton":       { "strategy": "text",        "value": "Cancel" },
+  "successToast":       { "strategy": "css",         "value": ".oxd-toast" }
+}

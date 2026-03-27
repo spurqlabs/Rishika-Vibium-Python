@@ -1,0 +1,7 @@
+{
+  "usernameInput": { "strategy": "css",  "value": "input[name='username']" },
+  "passwordInput": { "strategy": "css",  "value": "input[type='password']" },
+  "loginButton":   { "strategy": "css",  "value": "button[type='submit']" },
+  "errorAlert":    { "strategy": "css",  "value": ".oxd-alert-content-text" },
+  "loginCard":     { "strategy": "css",  "value": ".orangehrm-login-container" }
+}

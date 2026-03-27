@@ -1,0 +1,4 @@
+{
+  "employeeNameInput": { "strategy": "placeholder", "value": "Type for hints..." },
+  "viewButton":        { "strategy": "css",         "value": ".oxd-button--success" }
+}

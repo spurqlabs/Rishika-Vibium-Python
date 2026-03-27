@@ -1,0 +1,5 @@
+{
+  "notesTextarea": { "strategy": "css",  "value": "textarea[placeholder='Type here']" },
+  "saveButton":    { "strategy": "css",  "value": "button[type='submit']" },
+  "cancelButton":  { "strategy": "text", "value": "Cancel" }
+}

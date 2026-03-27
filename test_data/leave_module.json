@@ -1,0 +1,30 @@
+{
+  "End to end leave module flow with entitlement setup and status verification": {
+    "credentials": {
+      "username": "Admin",
+      "password": "admin123"
+    },
+    "entitlement": {
+      "addTo": "Individual Employee",
+      "leaveType": "CAN - Personal",
+      "leavePeriod": "2026-01-01 - 2026-31-12",
+      "entitlementDays": "5"
+    },
+    "leaveApplication": {
+      "leaveType": "CAN - Personal",
+      "fromDate": "2026-20-07",
+      "toDate": "2026-22-07",
+      "comments": "Personal appointment"
+    },
+    "leaveFilter": {
+      "fromDate": "2026-01-01",
+      "toDate": "2026-31-12"
+    },
+    "expectedResults": {
+      "entitlementSuccess": "Successfully Saved",
+      "leaveSuccess": "Successfully Saved",
+      "leaveStatus": "Pending Approval",
+      "loginPageUrl": "/auth/login"
+    }
+  }
+}

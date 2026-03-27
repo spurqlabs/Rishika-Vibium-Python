@@ -1,0 +1,10 @@
+{
+  "employeeNameInput": { "strategy": "placeholder", "value": "Type for hints..." },
+  "leaveTypeSelect":   { "strategy": "css",         "value": ".oxd-select-wrapper" },
+  "leaveBalance":      { "strategy": "css",         "value": ".oxd-input-group__label" },
+  "fromDateInput":     { "strategy": "css",         "value": "input[placeholder='yyyy-dd-mm']:first-of-type" },
+  "toDateInput":       { "strategy": "css",         "value": "input[placeholder='yyyy-dd-mm']:last-of-type" },
+  "commentsTextarea":  { "strategy": "css",         "value": "textarea" },
+  "assignButton":      { "strategy": "css",         "value": "button[type='submit']" },
+  "cancelButton":      { "strategy": "css",         "value": "button[type='button']" }
+}

@@ -1,0 +1,8 @@
+{
+  "dashboardHeader":     { "strategy": "css",  "value": ".oxd-topbar-header-title" },
+  "leaveNavItem":        { "strategy": "text", "value": "Leave" },
+  "userDropdownTrigger": { "strategy": "css",  "value": ".oxd-userdropdown-tab" },
+  "loggedInUsername":    { "strategy": "css",  "value": ".oxd-userdropdown-name" },
+  "logoutOption":        { "strategy": "text", "value": "Logout" },
+  "dashboardWidget":     { "strategy": "css",  "value": ".orangehrm-dashboard-widget" }
+}
