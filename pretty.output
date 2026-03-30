@@ -1,0 +1,23 @@
+@smoke @timesheet
+Feature: Timesheet Module - Edit Timesheet Entry # features/timesheet_module.feature:2
+
+  @smoke
+  Scenario: Edit existing timesheet entry with manual step flow  # features/timesheet_module.feature:5
+    Given the user launches the OrangeHRM application            # steps/leave_flow_steps.py:5
+    When the user logs in with valid credentials                 # steps/leave_flow_steps.py:15
+    And the user is on the Dashboard page                        # steps/recruitment_steps.py:4
+    When the user navigates to Time -> Timesheets                # steps/timesheet_steps.py:4
+    Then the ViewEmployeeTimesheet page is displayed             # steps/timesheet_steps.py:10
+    When the user clicks on Timesheet dropdown option            # steps/timesheet_steps.py:16
+    Then the Timesheet dropdown list is displayed                # steps/timesheet_steps.py:22
+    When the user selects My Timesheets from Timesheet dropdown  # steps/timesheet_steps.py:28
+    Then the ViewMyTimesheet page is displayed                   # steps/timesheet_steps.py:34
+    When the user clicks on Edit button                          # steps/timesheet_steps.py:40
+    Then the EditTimesheet page is displayed                     # steps/timesheet_steps.py:46
+    When the user enters project name from test data             # steps/timesheet_steps.py:52
+    And the user enters activity name from test data             # steps/timesheet_steps.py:60
+    And the user enters time duration from test data             # steps/timesheet_steps.py:67
+    When the user clicks on Save button                          # steps/timesheet_steps.py:74
+    When the user logs out from the application                  # steps/leave_flow_steps.py:126
+    Then the user session should be terminated successfully      # steps/leave_flow_steps.py:132
+

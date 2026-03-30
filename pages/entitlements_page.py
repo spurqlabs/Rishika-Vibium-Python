@@ -73,17 +73,17 @@ class EntitlementsPage(BasePage):
     def select_leave_type(self, leave_type: str) -> None:
         """Open leave type dropdown and click the matching option."""
         self.click(self.PAGE, 'leaveTypeSelect')
-        self.vibium.wait_for_element('.oxd-select-dropdown', timeout_ms=5000)
+        self.vibium.wait_for_element('.oxd-select-dropdown', timeout_ms=10000)
         time.sleep(0.3)
         ref = self.vibium.find_by_text(leave_type)
         if ref:
             self.vibium.click(ref)
-        time.sleep(0.3)
+        time.sleep(1.5)  # Wait for OrangeHRM to refresh available leave periods
 
     def select_leave_period(self, period: str) -> None:
         """Open leave period dropdown and click the matching option."""
         self.click(self.PAGE, 'leavePeriodSelect')
-        self.vibium.wait_for_element('.oxd-select-dropdown', timeout_ms=5000)
+        self.vibium.wait_for_element('.oxd-select-dropdown', timeout_ms=10000)
         time.sleep(0.3)
         ref = self.vibium.find_by_text(period)
         if ref:

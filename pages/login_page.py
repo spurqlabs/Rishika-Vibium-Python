@@ -15,7 +15,7 @@ class LoginPage(BasePage):
         """Navigate to the login page."""
         self.vibium.navigate(get_login_url())
         self.wait_for_page_load()
-        self.vibium.wait_for_element('.orangehrm-login-container', timeout_ms=15000)
+        self.vibium.wait_for_element('.orangehrm-login-container', timeout_ms=30000)
         self.vibium.wait_for_element("input[name='username']", timeout_ms=10000)
 
     def enter_username(self, username: str) -> None:

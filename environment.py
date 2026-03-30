@@ -1,4 +1,5 @@
 import os
+import base64
 from utils.vibium_helper import VibiumHelper
 from utils.config_reader import get_config, get_screenshots_dir
 from utils.scenario_context import set_scenario, clear as clear_scenario
@@ -34,6 +35,16 @@ def before_all(context):
 
 def before_scenario(context, scenario):
     """Load test data and instantiate page objects before each scenario."""
+    # Reset browser state to prevent cross-scenario interference
+    try:
+        context.vibium.navigate('about:blank')
+    except Exception:
+        pass
+
+    # Track current scenario and step index for screenshot keying
+    context.current_scenario = scenario
+    context._step_index = 0
+
     # Register active scenario in the shared context utility
     set_scenario(scenario.feature.filename, scenario.name)
 
@@ -49,6 +60,39 @@ def before_scenario(context, scenario):
     context.candidates_page = CandidatesPage(context.vibium)
     context.shortlist_page = ShortlistPage(context.vibium)
     context.timesheet_page = TimesheetPage(context.vibium)
+
+
+def after_step(context, step):
+    """Capture a screenshot after every step and attach it directly to the step object.
+
+    Vibium always writes to its own fixed location and prints
+    'Screenshot saved to <path>' to stdout — we parse that path and read it.
+    """
+    import subprocess as _sp
+    step.screenshot_b64 = None
+    try:
+        result = _sp.run(
+            f'{context.vibium.vibium_bin} screenshot',
+            shell=True, capture_output=True, timeout=30
+        )
+        if result.returncode != 0:
+            print(f'\n[StepScreenshot] Vibium returned {result.returncode}: {result.stderr!r}')
+            return
+
+        stdout_text = result.stdout.decode('utf-8', errors='replace').strip()
+        # stdout: "Screenshot saved to C:\Users\...\screenshot.png"
+        prefix = 'Screenshot saved to '
+        if prefix not in stdout_text:
+            print(f'\n[StepScreenshot] Unexpected output: {stdout_text!r}')
+            return
+
+        filepath = stdout_text[stdout_text.index(prefix) + len(prefix):].strip()
+        with open(filepath, 'rb') as f:
+            step.screenshot_b64 = base64.b64encode(f.read()).decode('utf-8')
+    except Exception as e:
+        print(f'\n[StepScreenshot] Failed at step "{step.name}": {e}')
+    finally:
+        context._step_index += 1
 
 
 def after_scenario(context, scenario):
@@ -72,3 +116,17 @@ def after_all(context):
         print('\n[Vibium] Browser daemon stopped.')
     except Exception:
         pass
+
+    reports_dir = context.config_data['execution']['reportsDir']
+
+    try:
+        from utils.cucumber_reporter import generate
+        generate(context._runner.features, reports_dir=reports_dir)
+    except Exception as e:
+        print(f'\n[CucumberReport] Reporter error: {e}')
+
+    try:
+        from utils.spurquality_reporter import report
+        report(context._runner.features)
+    except Exception as e:
+        print(f'\n[SpurQuality] Reporter error: {e}')

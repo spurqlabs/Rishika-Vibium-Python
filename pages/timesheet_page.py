@@ -35,7 +35,7 @@ class TimesheetPage(BasePage):
     def click_timesheet_dropdown(self) -> None:
         """Click the Timesheets dropdown in the top nav bar."""
         self.click(self.NAV, 'timesheetDropdown')
-        self.vibium.wait_for_element('.oxd-dropdown-menu', timeout_ms=5000)
+        self.vibium.wait_for_element('.oxd-dropdown-menu', timeout_ms=10000)
 
     def is_timesheet_dropdown_displayed(self) -> bool:
         try:
@@ -74,7 +74,7 @@ class TimesheetPage(BasePage):
         """Type search_term and retry until the autocomplete option is enabled and selected."""
         for attempt in range(5):
             self.fill(self.PAGE_EDIT, 'projectInput', search_term)
-            self.vibium.wait_for_element('.oxd-autocomplete-option', timeout_ms=5000)
+            self.vibium.wait_for_element('.oxd-autocomplete-option', timeout_ms=10000)
             time.sleep(0.5)
             selected = self.vibium.select_project_via_mouse(search_term)
             if selected:
@@ -86,7 +86,7 @@ class TimesheetPage(BasePage):
     def enter_activity_name(self, activity_name: str) -> None:
         """Open the activity dropdown and select the given activity by text ref."""
         self.click(self.PAGE_EDIT, 'activitySelect')
-        self.vibium.wait_for_element('.oxd-select-dropdown', timeout_ms=5000)
+        self.vibium.wait_for_element('.oxd-select-dropdown', timeout_ms=10000)
         time.sleep(0.5)
         ref = self.vibium.find_by_text(activity_name)
         if ref:

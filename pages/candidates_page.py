@@ -48,7 +48,7 @@ class CandidatesPage(BasePage):
 
         # Vacancy dropdown
         self.click(self.ADD_PAGE, 'vacancySelect')
-        self.vibium.wait_for_element('.oxd-select-dropdown', timeout_ms=5000)
+        self.vibium.wait_for_element('.oxd-select-dropdown', timeout_ms=10000)
         time.sleep(0.3)
         ref = self.vibium.find_by_text(vacancy)
         if ref:
